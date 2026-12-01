@@ -1,0 +1,72 @@
+/* 태그 선택자 */
+body {
+  background-color: ivory;
+  font-family: "malgun gothic", "arial";
+  color: black;
+  line-height: 1.5;
+}
+
+/* 클래스 선택자 */
+.btn {
+  border: none;
+  border-radius: 8px;
+  background-color: brown;
+  color: white;
+  padding: 8px 20px;
+}
+
+/* 자손 선택자 */
+nav a {
+  color: #1d64b0;
+  text-decoration: none;
+}
+
+/* 자식 선택자 */
+nav > ul > li {
+  display: inline-block;
+  margin-right: 10px;
+}
+
+/* 가상 클래스 */
+nav a:hover {
+  text-decoration: underline;
+}
+
+.profile-body {
+  width: min(100%, 300px);
+  margin: 10px auto;
+  border: 1px solid #b4846c;
+  border-radius: 8px;
+  box-shadow: 0 6px 20px #fcdec0;
+  text-align: center;
+  background-color: #fdf5e6;
+}
+
+header {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-bottom: 1px solid;
+}
+
+nav ul {
+  display: flex;
+  gap: 1.5rem;
+  margin: 0;
+}
+
+.card-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.work-card {
+  flex: 1 1 100px;
+  border: 1px solid;
+  border-radius: 8px;
+  background-color: #fdf5e6;
+  text-align: center;
+  font-size: 10px;
+  color: #967e76;
+}
