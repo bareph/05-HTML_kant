@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Flex 실습 1</title>
+    <style>
+      .row {
+        display: flex;
+        gap: 8px;
+        justify-content: space-between;
+        align-items: center;
+        height: 200px;
+        background: #e3f4f4;
+        flex-direction: row;
+      }
+
+      .row div {
+        background-color: #f8f6f4;
+        padding: 10px;
+      }
+
+      .side {
+        width: 100px;
+      }
+
+      .main {
+        flex: 1;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="row">
+      <div class="side">side bar</div>
+      <div class="main">content</div>
+    </div>
+  </body>
+</html>
