@@ -1,6 +1,6 @@
 .page {
   display: grid;
-  grid-template-columns: 100px 1fr 150px; /* 컬럼 */
+  grid-template-columns: 100px 1fr 250px; /* 컬럼 */
   grid-template-rows: auto auto 1fr auto; /* 로우 */
   grid-template-areas:
     "header header header"
@@ -29,6 +29,7 @@
   font-size: 20px;
   color: #b6ad90;
   font-weight: 10px;
+  text-align: center;
   position: sticky;
   top: 0;
 }
@@ -62,10 +63,6 @@ nav a:hover {
   grid-area: profile-image;
   margin: none;
   border: 1px solid #c2c5aa;
-}
-
-.m-info {
-  margin-top: px;
 }
 
 .p-aside {
